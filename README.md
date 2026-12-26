@@ -1,7 +1,7 @@
 <div align="center">
 <img src="./banner.svg" alt="Ranjith DVE — creative developer with a multicolor prism illustration" width="100%" />
 <br/><br/>
-**Web development · Visual design · Creative projects**
+<strong>Web development · Visual design · Creative projects</strong>
 </div>
 
 ## About me
@@ -13,10 +13,6 @@ Hi, I'm Ranjith DVE. I build web experiences with a focus on clear interfaces, t
 ### [Prism Board](https://github.com/r9443933886-lab/prism-board)
 
 A colorful, responsive workspace for organizing creative projects. Create and edit projects, track progress, and search or filter the library. Changes are saved in your browser.
-
-![HTML5](https://img.shields.io/badge/HTML5-ef8062?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-7654d6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-f5c86b?style=flat-square&logo=javascript&logoColor=252039)
 
 [Explore the source](https://github.com/r9443933886-lab/prism-board)
 
