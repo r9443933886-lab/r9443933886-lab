@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+<title id="title">Ranjith DVE — Developer portfolio</title><desc id="desc">A dark indigo banner with a geometric orbital illustration and a cyan accent.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10182e"/><stop offset=".55" stop-color="#171c3a"/><stop offset="1" stop-color="#292052"/></linearGradient>
+<linearGradient id="orbit" x2="1" y2="1"><stop stop-color="#54e5eb"/><stop offset="1" stop-color="#a58aff"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b4c5ff" stroke-opacity=".09"/></pattern>
+<radialGradient id="glow"><stop stop-color="#8059ed" stop-opacity=".42"/><stop offset="1" stop-color="#8059ed" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1000" height="300" rx="18" fill="url(#bg)"/><rect width="1000" height="300" rx="18" fill="url(#grid)"/><ellipse cx="786" cy="147" rx="220" ry="145" fill="url(#glow)"/>
+<path d="M30 26H78 M30 26V47 M970 274H922 M970 274V253" fill="none" stroke="#73e6ef" stroke-opacity=".65" stroke-width="2"/>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="54" y="69" fill="#6de5e9" font-size="13" font-weight="700" letter-spacing="3">DEVELOPER PORTFOLIO</text><text x="50" y="144" fill="#f4f6ff" font-size="62" font-weight="700" letter-spacing="-2">Ranjith DVE</text><text x="54" y="187" fill="#c7d2f3" font-size="23">Web development &amp; creative projects</text><path d="M54 213H432" stroke="#7483c6" stroke-opacity=".5"/><text x="54" y="247" fill="#aab9e3" font-size="13" letter-spacing="2">BUILD  /  EXPLORE  /  LEARN</text></g>
+<g transform="translate(790 150)" fill="none" stroke="url(#orbit)"><circle r="92" stroke-opacity=".32" stroke-dasharray="3 6"/><circle r="66" stroke-opacity=".55"/><ellipse rx="110" ry="39" transform="rotate(-29)" stroke-width="2"/><ellipse rx="110" ry="39" transform="rotate(29)" stroke-width="2"/><ellipse rx="110" ry="39" transform="rotate(90)" stroke-width="1.5" stroke-opacity=".75"/><path d="M0-37 32-18 32 19 0 38 -32 19 -32-18Z M0-37V0 M-32-18 0 0 32-18 M0 0V38" stroke-width="2.5"/><circle cy="-37" r="3" fill="#80edf1"/><circle r="4" fill="#c5b3ff"/><circle cx="-92" cy="38" r="4" fill="#64e5ed" stroke="none"/><circle cx="88" cy="41" r="4" fill="#bca1ff" stroke="none"/></g>
+<g fill="#88a7ff" opacity=".65"><circle cx="650" cy="48" r="2"/><circle cx="941" cy="79" r="2"/><circle cx="679" cy="248" r="2"/><circle cx="929" cy="216" r="2"/></g></svg>
